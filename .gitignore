@@ -1,0 +1,12 @@
+# Environment
+.env
+
+# Binary
+bin/
+
+# Test coverage
+coverage.out
+coverage.html
+
+# Go
+*.test
